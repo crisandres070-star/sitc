@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pandas
+requests
+python-multipart
+apscheduler
+plotly
+streamlit
+streamlit-folium
+folium
